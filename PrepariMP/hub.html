@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d16">
+  <title>Prepari MP — Espace étudiant</title>
+  <link rel="stylesheet" href="hub.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="app-shell" id="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">P</span>
+        <span>Prepari<small>ÉDITION MP</small></span>
+      </a>
+      <nav class="nav-list" id="main-nav" aria-label="Navigation principale">
+        <button class="nav-item active" data-view="dashboard"><span>▦</span>Vue d'ensemble</button>
+        <div class="nav-caption">RESSOURCES</div>
+        <button class="nav-item" data-view="drives"><span>⊞</span>Drives &amp; Ressources</button>
+        <a class="nav-item" href="specialite.html" style="text-decoration:none"><span>◫</span>Cours &amp; Matières</a>
+        <div class="nav-caption">APPRENDRE</div>
+        <button class="nav-item" data-view="focus"><span>◷</span>Focus &amp; Pomodoro</button>
+        <button class="nav-item" data-view="flashcards"><span>▤</span>Flashcards</button>
+        <button class="nav-item" data-view="encyclopedia"><span>∑</span>Formules &amp; méthodes</button>
+        <div class="nav-caption">S'ORGANISER</div>
+        <button class="nav-item" data-view="planner"><span>▦</span>Planning</button>
+        <button class="nav-item" data-view="library"><span>▣</span>Ma bibliothèque</button>
+        <button class="nav-item" data-view="pdf"><span>▧</span>Lecteur PDF &amp; notes</button>
+        <div class="nav-caption">PROGRESSION</div>
+        <button class="nav-item" data-view="achievements"><span>✦</span>Défis &amp; habitudes</button>
+        <button class="nav-item" data-view="community"><span>◎</span>Communauté</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="local-status"><i></i><span>Mode local · Données sur cet appareil</span></div>
+        <a href="index.html" class="back-home">← Retour à l'accueil</a>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar" id="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Ouvrir le menu">☰</button>
+        <div>
+          <div class="eyebrow" id="top-eyebrow">TON ESPACE DE TRAVAIL · MP</div>
+          <div class="top-title" id="top-title">Vue d'ensemble</div>
+        </div>
+        <div class="top-actions">
+          <span class="year-pill" id="year-label">2e année</span>
+          <select id="year-select" aria-label="Année">
+            <option value="1">1re année</option>
+            <option value="2" selected>2e année</option>
+          </select>
+          <span class="avatar" id="track-avatar">MP</span>
+        </div>
+      </header>
+
+      <div class="view-container" id="view-container" aria-live="polite"></div>
+
+      <footer class="app-footer" id="app-footer">
+        Prepari MP · Conçu pour les Classes Préparatoires tunisiennes (Mathématiques - Physique)
+        <span>Vos données restent sur cet appareil.</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="hidden-file" accept="application/pdf,.pdf" hidden>
+  <script src="data.js"></script>
+  <script src="progress.js"></script>
+  <script src="hub.js"></script>
+</body>
+</html>
